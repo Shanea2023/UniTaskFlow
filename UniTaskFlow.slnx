@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="EasyTest" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="UniTaskFlow/UniTaskFlow.Blazor.Server/UniTaskFlow.Blazor.Server.csproj" />
+  <Project Path="UniTaskFlow/UniTaskFlow.Module/UniTaskFlow.Module.csproj" />
+</Solution>
